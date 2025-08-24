@@ -7,6 +7,20 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/main/Dotnet.gitignore
 
+# Visual Studio files
+.vs/
+*.vsidx
+*.suo
+*.user
+bin/
+obj/
+Debug/
+Release/
+
+# Other common exclusions
+*.log
+*.tmp
+
 # Build results
 [Dd]ebug/
 [Dd]ebugPublic/

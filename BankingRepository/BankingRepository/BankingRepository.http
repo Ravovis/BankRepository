@@ -1,0 +1,6 @@
+@BankingRepository_HostAddress = http://localhost:5117
+
+GET {{BankingRepository_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
